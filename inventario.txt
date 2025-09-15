@@ -1,0 +1,4 @@
+Camiseta Azul, 34.0 USD, 67 unidades, L
+Pantalón Negro, 25.0 USD, 30 unidades, L
+Chaqueta Roja, 40.0 USD, 20 unidades, S
+Zapatillas Deportivas, 60.0 USD, 10 unidades, 42
